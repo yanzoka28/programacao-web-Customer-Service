@@ -1,0 +1,18 @@
+server:
+  port: 8002
+
+spring:
+  datasource:
+    url: jdbc:postgresql://ep-dawn-term-ac4fi3gt-pooler.sa-east-1.aws.neon.tech/neondb
+    username: neondb_owner
+    password: npg_8RymeXhCQls5
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+  jackson:
+    date-format: "dd-MM-yyyy"
